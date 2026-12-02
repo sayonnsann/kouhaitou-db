@@ -1,8 +1,8 @@
 {
-  "session": "morning_open",
-  "session_label": "前場寄付",
-  "as_of_date": "2026-11-30",
-  "updated_at": "2026/11/30 16:52:59",
-  "updated_count": 4173,
+  "session": "afternoon_close",
+  "session_label": "後場引け",
+  "as_of_date": "2026-12-02",
+  "updated_at": "2026/12/02 12:23:13",
+  "updated_count": 4073,
   "total_count": 4244
 }
